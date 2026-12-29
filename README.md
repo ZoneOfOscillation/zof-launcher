@@ -4,4 +4,4 @@
 
 Телеграм: https://t.me/zoneofoscillation
 
-Minecraft принадлежит Mojang и Microsoft, проект с ними не связан. Игра и Forge скачиваются с их серверов.
+Minecraft принадлежит Mojang и Microsoft, проект с ними не связан. Игра скачивается с их серверов, Forge выложен без изменений.
